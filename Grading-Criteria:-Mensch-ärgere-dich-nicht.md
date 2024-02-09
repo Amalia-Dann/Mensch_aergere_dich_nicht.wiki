@@ -58,14 +58,14 @@ ________________________________________________________________________________
 ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
 ### Die Studierenden können ihre Software erläutern und begründen. (5)
-<!-- You have helped someone else and taught something to a fellow student (get a support message from one person) -->
+In unserem ersten großen Projekt in Python haben wir gemeinsam an der Entwicklung eines Spiels gearbeitet. Es war eine spannende und lehrreiche Erfahrung, die uns ermöglichte, unsere Programmierkenntnisse weiter zu vertiefen und an unseren praktischen Fähigkeiten zu arbeiten.
 
 **Felix Hilfe für Amalia:**
 
-
+---
 **Amalias Hilfe für Felix:**
 
-
+----------------------------
 ### Sie können existierenden Code analysieren und beurteilen. (5)
 https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/wiki/Grading-Criteria:-Anderes-Projekt-(Hangman)
 
