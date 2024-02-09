@@ -5,7 +5,7 @@ ________________________________________________________________________________
 ### Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
 
 Um die prozedurale Programmierung gut umsetzen zu können haben wir Klassen zusätzlich zur Main verwendet. In diesen Klassen wurden zum Beispiel Methoden benutzt, welche dann wiederum in den Objekten der Main aufgerufen werden. 
-Da wir 16 Figuren haben müsste man theoretisch manche Funktionen 16 mal in den Code mit implementieren. Durch die Klassen und Methoden sparen wir an Code und damit Speicherplatz. Dadurch, dass die Figuren alle die gleichen Eigenschaften besitzen machen wir uns die Wiederverwendbarkeit zu Nutze. \
+Da wir 16 Figuren haben müsste man theoretisch manche Funktionen 16 mal in den Code mit implementieren. Durch die Klassen und Methoden sparen wir an Code und damit Speicherplatz. Dadurch, dass die Figuren alle die gleichen Eigenschaften besitzen machen wir uns die Wiederverwendbarkeit zu Nutze. 
 
 Die Problematik mit den Koordinaten hat uns gezeigt, dass die Aufteilung in Klassen sehr sinnvoll ist. \
 --> Wir konnten einmal die Koordinaten ändern und mussten nicht in jeder Zeile, in der die Koordinaten verwendet werden danach schauen. (Klasse: gamefield) 
@@ -19,7 +19,6 @@ Die klare Struktur wird bei uns durch die Nutzung von Funktionen sichergestellt.
 
 ![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/e30daee4-e7e0-4cdf-9b5b-dc24a39c6ae4)
 
-
 Diese Funktion wird jedes mal aufgerufen, wenn ein Button (der 16 Figuren) angeklickt wird. Dabei wird die gewürfelte Zahl, die aktuelle Position, sowie Farbe und Figurennummer übergeben. 
 In der Funktion selbst wird die Farbe überprüft und wo man sich im Moment befindet (Haus oder Feld). Um sich aus dem Haus zu bewegen, wird die Augenzahl des Würfels überprüft. Nur bei einer sechs darf man auf das Startfeld ziehen. 
 Befindet man sich nicht im Haus wird durch eine for-Schleife die aktuelle Position in der Felder-Liste gesucht und um die Augenzahl erhöht. (Die Felder-Liste enthält 40 Einträge, welche wiederum die x- und y-Koordinaten der einzelnen Felder enthält. 
@@ -31,6 +30,8 @@ Wir haben für das Projekt das Tool "Code With Me" von Pycharm verwendet. \
 Der Code wurde von Amalia dann immer auf github gepusht. Erst gegen Ende wurden die Veränderungen von Felix sichtbar (wurde aber bereits angesprochen)
 
 ### Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/1a5e8380-8b0e-4cf4-b782-892cd5e844ee)
+
 ![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/2d4a5d39-3a10-4ab0-ad36-2034eea153b9)
 
 In diesem Beispiel haben wir die Datenstruktur Dictionaries verwendet.
@@ -38,7 +39,7 @@ In diesem Beispiel haben wir die Datenstruktur Dictionaries verwendet.
 Erklärung: \
 In der Funktion die die Parameter aktuelle Figur sowie die neue Position der Figur übergeben bekommt, wir in einer Schleife überprüft, ob sich bereits eine andere Figur auf ebendiesem Feld befindet
 
-![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/e84b4cac-76a4-40af-bab7-d28c08f3614a) 
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/e84b4cac-76a4-40af-bab7-d28c08f3614a) \
 Das Dictionary trägt hierbei dazu bei, dass der Abgleich der Daten ermöglicht wird. 
 
 ____________________________________________________________________________________________________________________________________________
@@ -68,10 +69,25 @@ ________________________________________________________________________________
 ### Sie können existierenden Code analysieren und beurteilen. (5)
 https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/wiki/Grading-Criteria:-Anderes-Projekt-(Hangman)
 
-### Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
-<!-- Which technology did you learn outside of the teacher given input -->
-<!-- Did you get help from someone in the classroom (get a support message here from the person who helped you) -->
+### Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Program
 
+- Hilfe: 
+In der Planungsphase haben wir uns mit einem Studenten aus einem höheren Semester zusammengesetzt und Tipps für die Herangehensweise erhalten.
+
+- Pygame:
+Dadurch, dass unser Spiel eine graphische Oberfläche hat, hat uns die Library von Pygame sehr viel weiterhelfen können. 
+Zusätzlich zum Unterricht haben wir uns in diese genauer eingearbeitet um uns verschiedene Sachen zu vereinfachen. 
+Wir haben die Library verwendet um die Maus zu tracken, sowie Tastatureingaben zu speichern. Somit konnten wir auch fremde Graphiken in das Spiel integrieren, wie zum Beispiel der Hintergrund des Startbildschirms (wurde von KI erstellt). Zusätzlich hatten wir die Möglichkeit aus den Fragen der Community und den Tutorials (https://www.pygame.org/wiki/tutorials) zu lernen. 
+
+- GUI:
+Da wir eine Vorstellung eines 2D Spielbrett hatten, wollten wir die Grafiken nicht missen. Dafür mussten wir uns grundlegende Fähigkeiten im Themengebiet Benutzeroberflächen aneignen. In unserer Oberfläche sind z.B. Buttons, Text(eingabe)felder und Bilder zu finden. 
+Dabei war Pygame auch eine große Hilfe ereignisgesteuerte Programmierung zu implementieren.
+
+- Objektorientierte Programmierung: 
+Um die Aufgabe eines größeren Projekts zu meistern, haben wir es uns zur Aufgabe gemacht, uns in die objektorentierte Programmierung einzuarbeiten. Auch wenn Python dafür nicht üblich verwendet wird, hatte es für unser Projekt viele Vorteile (siehe oben). 
+
+- Python-Kenntnisse:
+Zusätzlich zu den ganzen neuen Dingen, die wir gelernt haben, haben wir auch unsere Grundkenntnisse vertieft und erweitert. Nur dadurch war das Projekt machbar.
 
 ____________________________________________________________________________________________________________________________________________
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
@@ -97,7 +113,25 @@ Bei Problemen, die beim Coden entstanden sind, Beispiele siehe oben, haben wir u
 Dadurch, dass wir immer wieder gecodet haben, hat sich eine Routine entwickelt ungefähr 4 oder 5 Mal die Woche zu Coden. 
 Besonders froh sind wir über die vorherige Planung, da wir dadurch einigen Problemen wie z.B. Planlosigkeit und Zeitmangel aus dem Weg gehen konnten. 
 
-- Funkionalität:
+- Funktionalität:
 ![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/b872fa88-8e7c-43d0-a8d3-c8ea596001c1)
 Dieser Aufbau der Funktionalität hat uns vor allem beim Schreiben der Methoden und Funktionen geholfen, da das Schaubild die Schwierigkeiten des Spiels möglichst einfach herunterbricht. 
 
+____________________________________________________________________________________________________________________________________________
+## Kenntnisse in prozeduraler Programmierung:
+
+# - Algorithmenbeschreibung
+
+# - Datentypen
+
+# - E/A-Operationen und Dateiverarbeitung
+
+# - Operatoren
+
+# - Kontrollstrukturen
+
+# - Funktionen
+
+# - Stringverarbeitung
+
+# - Strukturierte Datentypen
