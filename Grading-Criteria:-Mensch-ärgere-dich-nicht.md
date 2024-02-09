@@ -120,18 +120,19 @@ Dieser Aufbau der Funktionalität hat uns vor allem beim Schreiben der Methoden 
 ____________________________________________________________________________________________________________________________________________
 ## Kenntnisse in prozeduraler Programmierung:
 
-# - Algorithmenbeschreibung
+## - Algorithmenbeschreibung
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/007a50e4-7b23-4557-9cff-45021a40bc0d)
 
-# - Datentypen
+## - Datentypen
 
-# - E/A-Operationen und Dateiverarbeitung
+## - E/A-Operationen und Dateiverarbeitung
 
-# - Operatoren
+## - Operatoren
 
-# - Kontrollstrukturen
+## - Kontrollstrukturen
 
-# - Funktionen
+## - Funktionen
 
-# - Stringverarbeitung
+## - Stringverarbeitung
 
-# - Strukturierte Datentypen
+## - Strukturierte Datentypen
