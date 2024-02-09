@@ -62,10 +62,13 @@ In unserem ersten großen Projekt in Python haben wir gemeinsam an der Entwicklu
 
 **Felix Hilfe für Amalia:**
 
----
+----------------------------
 **Amalias Hilfe für Felix:**
 
 ----------------------------
+Das Projekt war nicht nur eine Gelegenheit, unsere technischen Fähigkeiten zu verbessern, sondern auch eine Gelegenheit, an Teamarbeit und Kommunikation zu feilen. Durch den Austausch von Ideen (vor allem Brainstorming) und die Zusammenarbeit an einem gemeinsamen Ziel konnten wir unser Projekt verwirklichen.
+Insgesamt war die Entwicklung dieses Spiels eine Erfahrung, die uns nicht nur technisch weitergebracht hat, sondern auch unsere Fähigkeiten als Programmierer und Teammitglieder gestärkt hat.
+
 ### Sie können existierenden Code analysieren und beurteilen. (5)
 https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/wiki/Grading-Criteria:-Anderes-Projekt-(Hangman)
 
