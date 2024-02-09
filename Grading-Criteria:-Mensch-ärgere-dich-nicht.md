@@ -61,7 +61,8 @@ ________________________________________________________________________________
 In unserem ersten großen Projekt in Python haben wir gemeinsam an der Entwicklung eines Spiels gearbeitet. Es war eine spannende und lehrreiche Erfahrung, die uns ermöglichte, unsere Programmierkenntnisse weiter zu vertiefen und an unseren praktischen Fähigkeiten zu arbeiten.
 
 **Felix Hilfe für Amalia:**
-
+Als wir mit dem Projekt begonnen haben, hatte ich noch keine Ahnung von Klassen, Methoden und Co. Grundsätzlich könnte man sagen, dass ich kein Wissen über die objektorientierte Programmierung besessen habe. Felix hingegen, hatte davor schon in Java programmiert und damit auch schon mit Klassen gearbeitet. Mit seiner Hilfe konnte ich recht schnell nachvollziehen, was es mit Klassen und Methoden auf sich hat und wie diese funktionieren. 
+Weiterhin hat er sich zuerst mit Pygame beschäftigt und mir daher auch beim Einlernen in die Library sehr geholfen. Wenn ich beim Coden Unterstützung gebraucht habe, hat er mir sehr oft helfen können. In dem Projekt haben wir uns oft gegenseitig ergänzt, wenn ich die Ideen hatte und er die Umsetzung.
 ----------------------------
 **Amalias Hilfe für Felix:**
 
