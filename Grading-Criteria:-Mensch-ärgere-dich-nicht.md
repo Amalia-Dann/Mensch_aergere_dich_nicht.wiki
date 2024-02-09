@@ -1,70 +1,103 @@
 # Grading Criteria Programmieren T3INF1004
-
+____________________________________________________________________________________________________________________________________________
 ## FACHKOMPETENZ (40 Punkte)
 
 ### Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
-<!-- Siehe Kenntnisse in prozeduraler Programmierung: zutreffendes wählen und beweisen-->
 
+Um die prozedurale Programmierung gut umsetzen zu können haben wir Klassen zusätzlich zur Main verwendet. In diesen Klassen wurden zum Beispiel Methoden benutzt, welche dann wiederum in den Objekten der Main aufgerufen werden. 
+Da wir 16 Figuren haben müsste man theoretisch manche Funktionen 16 mal in den Code mit implementieren. Durch die Klassen und Methoden sparen wir an Code und damit Speicherplatz. Dadurch, dass die Figuren alle die gleichen Eigenschaften besitzen machen wir uns die Wiederverwendbarkeit zu Nutze. \
+
+Die Problematik mit den Koordinaten hat uns gezeigt, dass die Aufteilung in Klassen sehr sinnvoll ist. \
+--> Wir konnten einmal die Koordinaten ändern und mussten nicht in jeder Zeile, in der die Koordinaten verwendet werden danach schauen. (Klasse: gamefield) 
+--> Dies vereinfacht und verkürzt die Wartungen des Codes enorm. 
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/73f4e159-11e5-4489-95c4-c627a02a1834) 
+
+Die klare Struktur wird bei uns durch die Nutzung von Funktionen sichergestellt. Diese erlauben, dass nicht jede Zeile an Code direkt nacheinander kommt, sondern, dass eine gewisse Struktur und trotzdem die Funktionalität bestehen bleibt.
 
 ### Sie können die Syntax und Semantik von Python (10)
-<!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
 
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/e30daee4-e7e0-4cdf-9b5b-dc24a39c6ae4)
+
+
+Diese Funktion wird jedes mal aufgerufen, wenn ein Button (der 16 Figuren) angeklickt wird. Dabei wird die gewürfelte Zahl, die aktuelle Position, sowie Farbe und Figurennummer übergeben. 
+In der Funktion selbst wird die Farbe überprüft und wo man sich im Moment befindet (Haus oder Feld). Um sich aus dem Haus zu bewegen, wird die Augenzahl des Würfels überprüft. Nur bei einer sechs darf man auf das Startfeld ziehen. 
+Befindet man sich nicht im Haus wird durch eine for-Schleife die aktuelle Position in der Felder-Liste gesucht und um die Augenzahl erhöht. (Die Felder-Liste enthält 40 Einträge, welche wiederum die x- und y-Koordinaten der einzelnen Felder enthält. 
+Wenn man sich am Ende der Felder-Liste befindet (Feld vor dem gelben Startfeld) wird diese wieder auf Null gesetzt, was ALLEN Farben ermöglicht, das Feld komplett zu umrunden.  
 
 ### Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
-<!-- Anhand von commits zeigen, wie sie im Projekt einen Beitrag geleistet haben-->
-Wir haben für das Projekt das Tool "Code With Me" von Pycharm verwendet. \
-Der Code wurde von Amalia dann immer auf github gepusht. 
 
+Wir haben für das Projekt das Tool "Code With Me" von Pycharm verwendet. \
+Der Code wurde von Amalia dann immer auf github gepusht. Erst gegen Ende wurden die Veränderungen von Felix sichtbar (wurde aber bereits angesprochen)
 
 ### Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
-<!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/2d4a5d39-3a10-4ab0-ad36-2034eea153b9)
 
+In diesem Beispiel haben wir die Datenstruktur Dictionaries verwendet.
 
+Erklärung: \
+In der Funktion die die Parameter aktuelle Figur sowie die neue Position der Figur übergeben bekommt, wir in einer Schleife überprüft, ob sich bereits eine andere Figur auf ebendiesem Feld befindet
 
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/e84b4cac-76a4-40af-bab7-d28c08f3614a) 
+Das Dictionary trägt hierbei dazu bei, dass der Abgleich der Daten ermöglicht wird. 
+
+____________________________________________________________________________________________________________________________________________
 ## METHODENKOMPETENZ (10 Punkte)
 
 ### Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
-<!-- Beweise anbringen für Nutzen folgender Tools (können links, screenshots und screnncasts sein)-->
+
+Für dieses Projekt haben wir Pycharm verwendet. Dazu haben wir uns Videos und Erklärungen angeschaut um uns gut einzuarbeiten. 
+Uns hat vor allem die Funktion "Code With Me" sehr gut daran gefallen. 
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/6e6413b2-5b95-4345-9e34-82b0b91a5c3f)
 
 
-
+Nach einigen Komplikationen haben wir es auch geschafft, Github mit Pycharm zu verbinden und unsere Veränderungen am Code zu pushen. \
+https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht
+____________________________________________________________________________________________________________________________________________
 ## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
 
 ### Die Studierenden können ihre Software erläutern und begründen. (5)
 <!-- You have helped someone else and taught something to a fellow student (get a support message from one person) -->
 
+**Felix Hilfe für Amalia:**
+
+
+**Amalias Hilfe für Felix:**
+
 
 ### Sie können existierenden Code analysieren und beurteilen. (5)
-<!-- You have critiqued another group project. Link to your critique here (another wiki page on your git) and link the project -->
-
+https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/wiki/Grading-Criteria:-Anderes-Projekt-(Hangman)
 
 ### Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
 <!-- Which technology did you learn outside of the teacher given input -->
 <!-- Did you get help from someone in the classroom (get a support message here from the person who helped you) -->
 
 
-
+____________________________________________________________________________________________________________________________________________
 ## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
 
 ### Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
-<!-- Which parts of your project are you proud of and why (describe, analyse, link) -->
-<!-- Where were the problems with your implementation, timeline, functionality, team management (describe, analyse, reflect from past to future, link if relevant) -->
 
+- Idee:
+Der Plan war von Anfang an klar, dass wir kein vollständig automatisiertes Spiel haben wollten, da sonst der Spielspaß verloren geht. Das Ziel war eine moderne, digitale Alternative zum klassischen Brettspiel. 
+Die Programmierung des Spiels ermöglicht eine starke Individualität je nach Spieler und deren Wünschen.
+Beispiele:
+--> Um aus den Häusern rauszukommen kann man einmal oder aber auch dreimal Würfeln
+--> Man kann sich selbst aus dem Spiel schlagen. 
 
-## Kenntnisse in prozeduraler Programmierung:
+==> Wir sind stolz darauf, dass die Figuren und den Würfel erfolgreich umgesetzt wurden und man diese auch selbst bedienen kann. 
 
-### - Algorithmenbeschreibung
+- Zeitmanagement: Trotz unserer verschiedenen Hobbies, Plänen, etc. haben wir es gemanaged Termine und Deadlines zu vereinbaren um das Projekt weiterhin am Laufen zu halten. Wir haben uns als Ziel gesetzt unsere vorher festgelegten Meilensteine Schritt für Schritt zu erreichen. Dazu haben wir uns regelmäßig (auf Discord und Präsenz) getroffen und immer wieder einige Zeit geplant, gecodet und verbessert.
 
-### - Datentypen
+- Probleme: \
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/ae6c06ef-7701-4eb8-8fd9-e53064a2a0e3)\
+Bei Problemen, die beim Coden entstanden sind, Beispiele siehe oben, haben wir uns nicht runterkriegen lassen sondern zusammengesetzt und die Planung wieder aufgenommen und verändert. 
 
-### - E/A-Operationen und Dateiverarbeitung
+- Reflexion: 
+Dadurch, dass wir immer wieder gecodet haben, hat sich eine Routine entwickelt ungefähr 4 oder 5 Mal die Woche zu Coden. 
+Besonders froh sind wir über die vorherige Planung, da wir dadurch einigen Problemen wie z.B. Planlosigkeit und Zeitmangel aus dem Weg gehen konnten. 
 
-### - Operatoren
+- Funkionalität:
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/b872fa88-8e7c-43d0-a8d3-c8ea596001c1)
+Dieser Aufbau der Funktionalität hat uns vor allem beim Schreiben der Methoden und Funktionen geholfen, da das Schaubild die Schwierigkeiten des Spiels möglichst einfach herunterbricht. 
 
-### - Kontrollstrukturen
-
-### - Funktionen
-
-### - Stringverarbeitung
-
-### - Strukturierte Datentypen
