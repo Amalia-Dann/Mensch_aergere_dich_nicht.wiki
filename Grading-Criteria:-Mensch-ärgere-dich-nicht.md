@@ -1,5 +1,4 @@
 # Grading Criteria Programmieren T3INF1004
-In jedem Unterbereich werden die Punkte (gerne auch Links ins GIT) erklärt, wie das LO erreicht worden ist.
 
 ## FACHKOMPETENZ (40 Punkte)
 
@@ -13,6 +12,8 @@ In jedem Unterbereich werden die Punkte (gerne auch Links ins GIT) erklärt, wie
 
 ### Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
 <!-- Anhand von commits zeigen, wie sie im Projekt einen Beitrag geleistet haben-->
+Wir haben für das Projekt das Tool "Code With Me" von Pycharm verwendet. \
+Der Code wurde von Amalia dann immer auf github gepusht. 
 
 
 ### Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
@@ -24,11 +25,6 @@ In jedem Unterbereich werden die Punkte (gerne auch Links ins GIT) erklärt, wie
 
 ### Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
 <!-- Beweise anbringen für Nutzen folgender Tools (können links, screenshots und screnncasts sein)-->
-
-<!-- GIT -->
-<!-- VSC -->
-<!-- Codepilot -->
-<!-- other -->
 
 
 
