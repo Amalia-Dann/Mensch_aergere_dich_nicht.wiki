@@ -121,18 +121,23 @@ ________________________________________________________________________________
 ## Kenntnisse in prozeduraler Programmierung:
 
 ## - Algorithmenbeschreibung
-![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/007a50e4-7b23-4557-9cff-45021a40bc0d)
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/52ae2d0f-c619-4a2b-8c3e-b6e853ae51c2)
 
 ## - Datentypen
-
-## - E/A-Operationen und Dateiverarbeitung
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/2aded521-9595-4d8b-b942-9e9a27d8858e)
 
 ## - Operatoren
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/3447f941-b62e-4e51-955c-ddd38b7f2ede)
 
 ## - Kontrollstrukturen
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/e3655640-b12b-427d-9437-76018fa8347f)
 
 ## - Funktionen
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/31f6f012-96e9-4466-bd81-6e726cc6ddf8)
 
 ## - Stringverarbeitung
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/fd1350c3-b55f-4111-9e19-33320a90e8f5)
 
 ## - Strukturierte Datentypen
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/6d432d3c-963d-4d6f-8788-a007e30db118)
+
