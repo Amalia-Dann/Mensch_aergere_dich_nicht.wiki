@@ -60,20 +60,21 @@ ________________________________________________________________________________
 ### Die Studierenden können ihre Software erläutern und begründen. (5)
 In unserem ersten großen Projekt in Python haben wir gemeinsam an der Entwicklung eines Spiels gearbeitet. Es war eine spannende und lehrreiche Erfahrung, die uns ermöglichte, unsere Programmierkenntnisse weiter zu vertiefen und an unseren praktischen Fähigkeiten zu arbeiten.
 
-**Felix Hilfe für Amalia:**
+### Felix Hilfe für Amalia:\
 Als wir mit dem Projekt begonnen haben, hatte ich noch keine Ahnung von Klassen, Methoden und Co. Grundsätzlich könnte man sagen, dass ich kein Wissen über die objektorientierte Programmierung besessen habe. Felix hingegen, hatte davor schon in Java programmiert und damit auch schon mit Klassen gearbeitet. Mit seiner Hilfe konnte ich recht schnell nachvollziehen, was es mit Klassen und Methoden auf sich hat und wie diese funktionieren. 
 Weiterhin hat er sich zuerst mit Pygame beschäftigt und mir daher auch beim Einlernen in die Library sehr geholfen. Wenn ich beim Coden Unterstützung gebraucht habe, hat er mir sehr oft helfen können. In dem Projekt haben wir uns oft gegenseitig ergänzt, wenn ich die Ideen hatte und er die Umsetzung.
-----------------------------
-**Amalias Hilfe für Felix:**
 
-----------------------------
+### Amalias Hilfe für Felix:\
+Während des gesamten Projekts war die Unterstützung von Amalia von großem Wert. Sie hatte in Python schon mehr Erfahrungen als ich und half mir oft dabei, Probleme zu lösen und Herausforderungen zu meistern, denen wir gegenüberstanden. Ihre Geduld und ihr Wissen aus ihrer Oberstufenzeit halfen mir dabei, die Grundlagen der Programmiersprache besser zu verstehen und mich später dann in komplexeren Konzepten zurechtzufinden.
+Eine wichtige Lektion, die ich aus dieser Zusammenarbeit gelernt habe, ist die Bedeutung verschiedener Perspektiven beim Programmieren. Amalia und ich hatten oft grundsätzlich verschiedene Ansätze zur Lösung eines Problems. Während ich selbst dazu neigte, mich bei einer bestimmten Methode zu verkopfen, brachte sie neue Ideen und alternative Lösungsansätze ein. Dies führte oft zu neuen Überlegungen und anregenden Diskussionen darüber, welcher Ansatz der beste war. Am Ende war es genau diese Vielfalt an Perspektiven, die es uns ermöglichte, die besten Lösungen zu finden und das Spiel erfolgreich zu entwickeln.
+
 Das Projekt war nicht nur eine Gelegenheit, unsere technischen Fähigkeiten zu verbessern, sondern auch eine Gelegenheit, an Teamarbeit und Kommunikation zu feilen. Durch den Austausch von Ideen (vor allem Brainstorming) und die Zusammenarbeit an einem gemeinsamen Ziel konnten wir unser Projekt verwirklichen.
 Insgesamt war die Entwicklung dieses Spiels eine Erfahrung, die uns nicht nur technisch weitergebracht hat, sondern auch unsere Fähigkeiten als Programmierer und Teammitglieder gestärkt hat.
 
 ### Sie können existierenden Code analysieren und beurteilen. (5)
 https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/wiki/Grading-Criteria:-Anderes-Projekt-(Hangman)
 
-### Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Program
+### Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
 
 - Hilfe: 
 In der Planungsphase haben wir uns mit einem Studenten aus einem höheren Semester zusammengesetzt und Tipps für die Herangehensweise erhalten.
