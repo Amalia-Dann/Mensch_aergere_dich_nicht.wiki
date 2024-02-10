@@ -72,6 +72,9 @@ Das Projekt war nicht nur eine Gelegenheit, unsere technischen Fähigkeiten zu v
 Insgesamt war die Entwicklung dieses Spiels eine Erfahrung, die uns nicht nur technisch weitergebracht hat, sondern auch unsere Fähigkeiten als Programmierer und Teammitglieder gestärkt hat.
 
 ### Sie können existierenden Code analysieren und beurteilen. (5)
+
+Auf dieser Seite des Wikis haben wir das Projekt von Recep, Salma und Katharina nach den Grading Criteria bewertet:
+
 https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/wiki/Grading-Criteria:-Anderes-Projekt-(Hangman)
 
 ### Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
