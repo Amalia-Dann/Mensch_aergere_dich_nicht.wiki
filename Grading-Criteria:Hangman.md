@@ -1,78 +1,139 @@
 # Grading Criteria Programmieren T3INF1004
 
-Bei diesen Grading Criteria handelt es sich um unsere Bewertung eine anderen Projekts. 
+Bei diesen Grading Criteria handelt es sich um unsere Bewertung eine anderen Projekts. Wir bewerten am 12.02.2024.
 
 Das passende Github zum Projekt findet man unter: 
 
-https://github.com/reco74/Hangman
+https://github.com/salmuuki/miniature-potato/tree/programmingwithuuki/Hangmanpics
 
-## FACHKOMPETENZ (40 Punkte)
+# FACHKOMPETENZ (40 Punkte)
 
-# Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
-<!-- Siehe Kenntnisse in prozeduraler Programmierung: zutreffendes wählen und beweisen-->
+## Die Studierenden kennen die Grundelemente der prozeduralen Programmierung. (10)
+Der vorliegende Code verwendet mehrere Funktionen die das Spiel steuern und den Code in mehrere Abschnitte unterteilen. Das ermöglicht die Unterscheidung in verschiedene Schwierigkeiten. Zudem wird der Code sequenziell ausgeführt, beginnend mit der hauptmenü Funktion. Zudem werden auch Variablen verwendet um Informationen zu speichern.
 
-# Sie können die Syntax und Semantik von Python (10)
-<!-- Eine Stelle aus ihrem Programmieren wählen auf die sie besonders stolz sind und begründen -->
+### Verbesserungsmöglichkeiten: 
 
+Obwohl der Code prozedural ist, könnte er durch die Verwendung von Klassen und objektorientierter Programmierung weiter strukturiert und organisiert werden. Zum Beispiel könnten Hangman-Spiel-Objekte erstellt werden, um den Zustand und die Logik eines Spiels zu verwalten.
 
-# Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
-<!-- Anhand von commits zeigen, wie jeder im Projekt einen Beitrag geleistet hat -->
+## Sie können die Syntax und Semantik von Python (10)
 
+### Verwendung von Kommentaren: 
 
-# Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
-<!-- Eine Stelle aus dem Projekt wählen auf die sie besonders stolz sind und begründen -->
+Kommentare wurden eingefügt, um den Code zu erklären. Insbesondere die Funktionen und deren Zweck werden beschrieben. Dies erleichtert anderen Entwicklern das Verständnis des Codes.
 
+### Verwendung von Konstanten: 
 
+Konstanten wie Fenstergröße, Farben und Schwierigkeitsstufen wurden am Anfang des Codes definiert und dann im gesamten Programm verwendet. Dies macht den Code wartbarer, da Änderungen an diesen Werten an einer zentralen Stelle vorgenommen werden können.
 
-## METHODENKOMPETENZ (10 Punkte)
+### Konsistente Benennung:
 
-# Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
-<!-- Beweise anbringen für Nutzen folgender Tools (können links, screenshots und screnncasts sein) -->
+Die Benennung von Variablen und Funktionen ist konsistent und beschreibend. Dadurch wird die Lesbarkeit des Codes erhöht. 
 
-<!-- zB -->
-<!-- GIT -->
-<!-- VSC -->
-<!-- Copilot -->
-<!-- other -->
+### Verwendung von Rechtecken für Kollisionserkennung: 
 
+Die Verwendung von Rechtecken zur Erkennung von Mauskollisionen mit Buttons ist eine effiziente Methode. Rechtecke sind einfacher zu berechnen und bieten eine zuverlässige Möglichkeit, Interaktionen zwischen Maus und Benutzeroberfläche zu überprüfen.
 
+## Verbesserungsvorschläge:
 
-## PERSONALE UND SOZIALE KOMPETENZ (20 Punkte)
+### Doppelte Initialisierung von Pygame: 
 
-# Die Studierenden können ihre Software erläutern und begründen. (5)
-<!-- Jeder in der Gruppe: You have helped someone else and taught something to a fellow student (get a support message from one person) -->
+In den Funktionen spiel_leicht(), spiel_mittel() und spiel_schwer() wird Pygame jeweils zweimal initialisiert. Dies ist ineffizient und kann zu unerwartetem Verhalten führen. Es sollte nur einmal in der Hauptfunktion hauptmenü() initialisiert werden.
 
-# Sie können existierenden Code analysieren und beurteilen. (5)
-<!-- Pro Gruppe:You have critiqued another group project. Link to your critique here (another wiki page on your git) and link the project in the critique, use these evaluation criteria to critique the other project. Make sure they get a top grade after making the suggested changes -->
+### Unnötige Schleifen: 
 
-# Sie können sich selbstständig in Entwicklungsumgebungen und Technologien einarbeiten und diese zur Programmierung und Fehlerbehebung einsetzen. (10)
-<!-- Which technology did you learn outside of the teacher given input -->
-<!-- Did you or your group get help from someone in the classroom (get a support message here from the person who helped you) -->
+In den genannten Funktionen gibt es zwei Schleifen, die praktisch denselben Code ausführen. Dies könnte in eine separate Funktion extrahiert werden, um Redundanz zu vermeiden und den Code zu vereinfachen.
 
+### Bildpfade als Liste: 
 
+Die Bildpfade werden als Liste von Zeichenketten definiert. Es könnte besser sein, eine Datenstruktur wie ein Dictionary zu verwenden, um die Zuordnung von Versuchen zu Bildpfaden klarer zu machen und den Code leichter verständlich zu gestalten.
 
-## ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
+### Kommentare:
 
-# Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
-<!-- Which parts of your project are you proud of and why (describe, analyse, link) -->
-<!-- Where were the problems with your implementation, timeline, functionality, team management (describe, analyse, reflect from past to future, link if relevant) -->
+Für eine bessere Verständlichkeit des Codes sollten mehr Kommentare verwendet werden.
 
+Durch die Berücksichtigung dieser Punkte könnte der Code weiter verbessert werden, sowohl in Bezug auf seine Effizienz als auch auf seine Wartbarkeit und Lesbarkeit.
 
+## Sie können ein größeres Programm selbständig entwerfen, programmieren und auf Funktionsfähigkeit testen (Das Projekt im Team) (10)
 
-## Kenntnisse in prozeduraler Programmierung:
+Auf Github sieht man bis jetzt nur Commits und Änderungen von einer Person. 
 
-# - Algorithmenbeschreibung
+## Sie kennen verschiedene Datenstrukturen und können diese exemplarisch anwenden. (10)
 
-# - Datentypen
+In dem gegebenen Code wurden verschiedene Datenstrukturen verwendet, einschließlich Listen und Dictionaries.
 
-# - E/A-Operationen und Dateiverarbeitung
+### Listen: 
 
-# - Operatoren
+Listen werden verwendet, um Wörter zu speichern. Beispielsweise werden in den Funktionen spiel_leicht(), spiel_mittel(), und spiel_schwer() Listen verwendet, um die Wörter auszuwählen, mit denen das Spiel gespielt wird. 
 
-# - Kontrollstrukturen
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/41bada59-ebde-4c39-9d47-aa2683d6e215)
 
-# - Funktionen
+### Dictionaries: 
 
-# - Stringverarbeitung
+Die Funktion ist_button_gedrueckt() verwendet ein Dictionary, um zu überprüfen, welcher Button gedrückt wurde, und gibt dann entsprechend True zurück.
 
-# - Strukturierte Datentypen
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/50312503-ea8e-4980-9045-7197c4bc1745)
+
+# METHODENKOMPETENZ (10 Punkte)
+
+## Die Studierenden können eine Entwicklungsumgebung verwenden um Programme zu erstellen (10)
+
+### Verwendete Bibiliotheken:
+
+- Pygame
+- Sys
+- Random
+
+### Github
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/c198d0bc-eb3c-4925-87b9-b8e214d27f5d)
+
+# ÜBERGREIFENDE HANDLUNGSKOMPETENZ (30 Punkte)
+
+## Die Studierenden können eigenständig Problemstellungen der Praxis analysieren und zu deren Lösung Programme entwerfen (30)
+
+Die Idee das Spiel von der realen Welt auf den Bildschirm zu bringen erfordert genaues reindenken in die Spiellogik. 
+Wir finden es gut, dass die Möglichkeit einer Datenbank implementiert werden soll. Auch die Umsetzung der Buchstabeneingabe gefällt uns sehr.
+
+# Kenntnisse in prozeduraler Programmierung:
+
+## - Algorithmenbeschreibung
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/689d1e92-f8f4-49e9-b959-cada4898f11e)
+
+## - Datentypen
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/1d8286cc-615d-4952-87d6-101da8ad359a)
+
+## - Operatoren
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/bb5bfea1-2663-4db5-b15c-8cad0079bc78)
+
+## - Kontrollstrukturen
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/3d4e7c82-6b33-4d7d-852e-713c5ed05784)
+
+## - Funktionen
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/4be2de6a-0de1-44dc-9d96-db1ecfb28538)
+
+## - Stringverarbeitung
+
+![image](https://github.com/Amalia-Dann/Mensch_aergere_dich_nicht/assets/125802798/d8279976-b89a-45dc-b005-15777b71275a)
+
+## - Strukturierte Datentypen
+
+Listen und Dictionaries siehe oben
+
+# Verbesserungsvorschläge:
+
+### Optimierung:
+
+Reduzieren des redundanten Code und nutzen von effektiv Schleifen und Datenstrukturen, um Duplikate zu vermeiden.
+
+### Benutzererfahrung:
+
+Verbesserung der Benutzererfahrung durch Feedback und die Integration von Soundeffekten oder Animationen.
+
+### Code-Dokumentation:
+
+Hinzufügen von Kommentaren und Docstrings, um den Code zu erklären und die Wartung zu erleichtern.
